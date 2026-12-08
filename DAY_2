@@ -76,14 +76,30 @@ class Main{
     public static void main(String[] args){
         Scanner cs=new Scanner(System.in);
         int a=cs.nextInt();//12
-        if (a>10){ //12>10
-            System.out.println(a+" is Positive Number");//12 is Greater
+        if (a>10){ //12>0
+            System.out.println("Positive");//Positive
         }
         else if (a<0){
-            System.out.println(a+" is Negative Number");
+            System.out.println("Negative");
         }
         else {
-            System.out.println("The Entered Number is Zero");
+            System.out.println("Zero");
         }
     }
+}
+9.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();//12
+        int b;
+        if (a%3==0){ //12
+            System.out.println("DIVISIBLE BY 3");// DIVISIBLE BY 3
+        }
+        else{
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+(a%3));
+        }
+        
+    }    
 }
