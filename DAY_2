@@ -1,8 +1,8 @@
 1.BY USING ESCAPE SEQUENCE
 class Main{
     public static void main(String[] args){
-        System.out.println("Pranesh");
-        System.out.println("NGP \"CS\" batch");
+        System.out.println("Pranesh");// pranesh
+        System.out.println("NGP \"CS\" batch");// NGP "CS" batch
    }
 }
 2. BY USING USER INPUTS
@@ -10,7 +10,63 @@ import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner dd=new Scanner(System.in);
-        int a=dd.nextInt();
-        System.out.println(a%10);
+        int a=dd.nextInt();// 1234
+        System.out.println(a%10);// 4
    }
+}
+3.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner dd=new Scanner(System.in);
+        float a=dd.nextFloat();//1234.456
+        System.out.printf(a%10);//4.4560547
+   }
+}
+4.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner dd=new Scanner(System.in);
+        float a=dd.nextFloat();//1234.456
+        System.out.printf("%.3f",a%10);//4.456
+   }
+}
+5.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner dd=new Scanner(System.in);
+        char ch=dd.next().charAt(0);// ABC
+        System.out.println(ch);//A
+   }
+}
+6.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();
+        if (a==0){
+            System.out.println("Equal");
+        }
+        else{
+            System.out.println("Not Equal");
+        }
+   }
+}
+7.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();//12
+        int b=cs.nextInt();//10
+        if (a>b){ //12>10
+            System.out.println(a+" is Greater");//12 is Greater
+        }
+        else{
+            System.out.println(b+" is Greater");
+        }
+    }
 }
