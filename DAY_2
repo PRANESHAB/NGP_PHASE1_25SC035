@@ -103,3 +103,34 @@ class Main{
         
     }    
 }
+10.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();//12
+        if((a%3==0) && (a%5==0)){
+            System.out.println("HiHello");
+        }
+         else if (a%3==0){ //12
+            System.out.println("Hi");// Hi
+        }
+        else if(a%5==0){
+            System.out.println("Hello");
+        }
+    }    
+}
+11.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();//1200
+        if((a%400==0) || (a%4==0 && a%100!=0)){ // true or true
+            System.out.println(a+" The Year Is Leap Year");
+        }
+        else{
+            System.out.println(a+" The Year Is Not Leap Year");
+        }
+    }    
+}
