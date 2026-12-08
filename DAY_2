@@ -127,10 +127,10 @@ class Main{
         Scanner cs=new Scanner(System.in);
         int Year=cs.nextInt();//1200
         if((Year%400==0) || (Year%4==0 && Year%100!=0)){ // true or true
-            System.out.println(Year+" The Year Is Leap Year");
+            System.out.println(Year+" Is Leap Year");
         }
         else{
-            System.out.println(Year+" The Year Is Not Leap Year");
+            System.out.println(Year+" Is Not Leap Year");
         }
     }    
 }
