@@ -125,12 +125,12 @@ import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner cs=new Scanner(System.in);
-        int a=cs.nextInt();//1200
-        if((a%400==0) || (a%4==0 && a%100!=0)){ // true or true
-            System.out.println(a+" The Year Is Leap Year");
+        int Year=cs.nextInt();//1200
+        if((Year%400==0) || (Year%4==0 && Year%100!=0)){ // true or true
+            System.out.println(Year+" The Year Is Leap Year");
         }
         else{
-            System.out.println(a+" The Year Is Not Leap Year");
+            System.out.println(Year+" The Year Is Not Leap Year");
         }
     }    
 }
