@@ -5,7 +5,7 @@ class Main{
         System.out.println("NGP \"CS\" batch");
    }
 }
-2. BY USING USER INPUT
+2. BY USING USER INPUTS
 import java.util.*;
 class Main{
     public static void main(String[] args){
