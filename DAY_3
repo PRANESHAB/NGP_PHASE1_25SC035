@@ -38,7 +38,7 @@ class Main{
           break;
           
       default:
-          System.out.println("IN VALID NUMBER");
+          System.out.println("INVALID NUMBER");
   }
  }
 3.SWITCH
@@ -136,22 +136,22 @@ class Main
 {
 	public static void main(String[] args) {
 	    Scanner cs=new Scanner(System.in);
-	    int a=cs.nextInt();
-	    int b=cs.nextInt();
+	    int a=cs.nextInt();//2
+	    int b=cs.nextInt();//2
 	    int c=0;
 	    for(int i=1;i<=b;i++){
 	        c=c+b;
-	        System.out.println(i+"*"+a+":"+ c);
+	        System.out.println(i+"*"+a+":"+ c);1*2=2,2*2=4
 	       
 	        }
      }
 }
-9.
+9.HOW MANY DIGITS IT HAVE
 import java.util.*;
 class Main
 {
 	public static void main(String[] args) {
-	    Scanner cs=new Scanner(System.in);
+	    Scanner cs=new Scanner(System.in);// 123
 	    int a=cs.nextInt();
 	    int i=0;
 	    int f=0;
@@ -159,36 +159,36 @@ class Main
 	        a=a/10;
 	        f++;
 	    }
-	        System.out.println(f);
+	        System.out.println(f);// 3
 	       
 	        
      }
 }
-10.
+10.SUM OF DIGIITS
 import java.util.*;
 class Main
 {
 	public static void main(String[] args) {
 	    Scanner cs=new Scanner(System.in);
-	    int a=cs.nextInt();
+	    int a=cs.nextInt();// 1234
 	    int f=0;
 	    while(a!=0){
 	        f+=a%10;
 	        a/=10;
 	        
 	    }
-	        System.out.println("SUM OF DIGITS:"+f);
+	        System.out.println("SUM OF DIGITS:"+f);// 10
 	       
 	        
      }
 }
-11.
+11.REVESE OF NUMBER
 import java.util.*;
 class Main
 {
 	public static void main(String[] args) {
 	    Scanner cs=new Scanner(System.in);
-	    int a=cs.nextInt();
+	    int a=cs.nextInt();// 234
 	    int f=0;
 	    int c;
 	    while(a!=0){
@@ -197,8 +197,28 @@ class Main
 	        f=f*10+c;
 	        
 	    }
-	        System.out.println(f);
+	        System.out.println(f);// 432
 	       
 	        
+     }
+}
+12.NUMBER OF DIGITS IS HAVE IN NUMBER
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int a=cs.nextInt();// 122234
+	    int b=cs.nextInt();// 2
+	    int f=0;
+	    int c=0;
+	    while(a!=0){
+	        c=a%10;
+	        if (b==c){
+	            f++;
+	        }
+	        a/=10;
+	    }
+	    System.out.println(f);// 3  
      }
 }
