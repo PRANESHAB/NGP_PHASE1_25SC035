@@ -1,0 +1,16 @@
+1.CHECK THE RAILWAY TIME IS VALID OR NOT VALID
+import java.util.*;
+class Main{
+    public static void main(String []args){
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();
+        int b=cs.nextInt();
+        int c=cs.nextInt();
+        if ((a>=0 && a<=23) && (b>=0 && b<=59) && (c>=0 && c<=59)){
+            System.out.println("VALID");
+        }
+        else {
+            System.out.println("NOT VALID");
+        }
+    }
+}
