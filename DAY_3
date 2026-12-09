@@ -146,3 +146,59 @@ class Main
 	        }
      }
 }
+9.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int a=cs.nextInt();
+	    int i=0;
+	    int f=0;
+	    while(a!=0){
+	        a=a/10;
+	        f++;
+	    }
+	        System.out.println(f);
+	       
+	        
+     }
+}
+10.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int a=cs.nextInt();
+	    int f=0;
+	    while(a!=0){
+	        f+=a%10;
+	        a/=10;
+	        
+	    }
+	        System.out.println("SUM OF DIGITS:"+f);
+	       
+	        
+     }
+}
+11.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int a=cs.nextInt();
+	    int f=0;
+	    int c;
+	    while(a!=0){
+	        c=a%10;
+	        a/=10;
+	        f=f*10+c;
+	        
+	    }
+	        System.out.println(f);
+	       
+	        
+     }
+}
