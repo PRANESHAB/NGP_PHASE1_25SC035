@@ -14,7 +14,7 @@ class Main{
         }
     }
 }
-2.
+2.BREAK STATEMENTS (SWITCH)
 import java.util.*;
 class Main{
     public static void main(String []args){
@@ -41,7 +41,7 @@ class Main{
           System.out.println("IN VALID NUMBER");
   }
  }
-3.
+3.SWITCH
 import java.util.*;
 class Main{
     public static void main(String []args){
@@ -71,7 +71,7 @@ class Main{
   }
  }
 }
-4.
+4.GET START AND END VALUE FOR USER AND DISPLAY IT
 import java.util.*;
 class Main
 {
@@ -84,7 +84,7 @@ class Main
 	}
    }
  }
-5.
+5.DIVISON OF NUMBER
 import java.util.*;
 class Main
 {
@@ -99,7 +99,7 @@ class Main
 	}
    }
  }
-6.
+6.FOCTORAL OF NUMBER
 import java.util.*;
 class Main
 {
@@ -114,7 +114,23 @@ class Main
    System.out.println(c);//3628800
  }
 }
-7.
+7.MUTLIPICATION WITH *
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int a=cs.nextInt();2
+	    int b=cs.nextInt();5
+	    int c=1;
+	    for(int i=1;i<=b;i++){
+	        c=C*i;
+	        System.out.println(i+"*"+a+":"+c);1*2=2,2*2=4
+	       
+	        }
+     }
+}
+8.MUTLIPICATION WITHOUT *
 import java.util.*;
 class Main
 {
@@ -122,10 +138,10 @@ class Main
 	    Scanner cs=new Scanner(System.in);
 	    int a=cs.nextInt();
 	    int b=cs.nextInt();
-	    int c=1;
+	    int c=0;
 	    for(int i=1;i<=b;i++){
-	        c=b*i;
-	        System.out.println(i+"*"+b+":"+c);
+	        c=c+b;
+	        System.out.println(i+"*"+a+":"+ c);
 	       
 	        }
      }
