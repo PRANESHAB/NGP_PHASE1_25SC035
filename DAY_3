@@ -3,14 +3,71 @@ import java.util.*;
 class Main{
     public static void main(String []args){
         Scanner cs=new Scanner(System.in);
-        int a=cs.nextInt();
-        int b=cs.nextInt();
-        int c=cs.nextInt();
-        if ((a>=0 && a<=23) && (b>=0 && b<=59) && (c>=0 && c<=59)){
-            System.out.println("VALID");
+        int a=cs.nextInt();// 23
+        int b=cs.nextInt();// 59
+        int c=cs.nextInt();// 59
+        if ((a>=0 && a<=23) && (b>=0 && b<=59) && (c>=0 && c<=59)){ // true && true && true
+            System.out.println("VALID"); // VALID
         }
         else {
             System.out.println("NOT VALID");
         }
     }
+}
+2.
+import java.util.*;
+class Main{
+    public static void main(String []args){
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();// 2
+  switch(a){
+      case 1:
+          System.out.println("CSE");
+          break;
+      case 2:
+          System.out.println("EEE"); // EEE
+          break;
+      case 3:
+          System.out.println("CSBS");
+          break;
+      case 4:
+          System.out.println("CS");
+          break;
+      case 5:
+          System.out.println("AIDS");
+          break;
+          
+      default:
+          System.out.println("IN VALID NUMBER");
+  }
+ }
+3.
+import java.util.*;
+class Main{
+    public static void main(String []args){
+        Scanner cs=new Scanner(System.in);
+        char a=cs.next().charAt(0);// +
+        int b=cs.nextInt();// 55
+        int c=cs.nextInt();// 55
+  switch(a){
+      case '+':
+          System.out.println(b+c);// 110
+          break;
+      case '-':
+          System.out.println(b-c);
+          break;
+      case '*':
+          System.out.println(b*c);
+          break;
+      case '/':
+          System.out.println(b/c);
+          break;
+      case '%':
+          System.out.println(b%c);
+          break;
+          
+      default:
+          System.out.println("INVALID OPERATION ");
+  }
+ }
 }
