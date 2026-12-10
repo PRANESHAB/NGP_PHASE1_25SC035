@@ -249,3 +249,20 @@ public class Main
         }
     }
 }
+15.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+        for(int col=0;col<a;col++,System.out.println()){
+            for(int row=0;row<=col;row++)
+             System.out.print(col+1);
+        }
+    }
+}//11111   
+22222   
+33333
+44444
+55555
