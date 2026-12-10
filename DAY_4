@@ -1,1 +1,251 @@
 1.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+		int count=0;
+		int n;
+		while(a!=0){
+		    n=a%10;
+		    if(n==3 || n==5 || n==7 || n==2){
+		        count++;
+		    }
+		    a=a/10;
+		}
+		System.out.println(count);
+	}
+}
+2.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+		int count=0;
+		int n;
+	    for(int i=2;i<a/2;i++){
+	        if(a%i==0){
+	            count++;
+	            break;
+	        }
+	    }
+	    if(count==0){
+	        System.out.println(a+ " is a prime number");
+	    }
+	    else{
+	        System.out.println(a+ " is not a prime number");
+	    }
+	}	
+}
+3.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+		int b=cs.nextInt();
+	    for(int i=a;i<=b;i++){
+	        int count=0;
+	        for(int j=2;j<i/2;j++){
+	            if(i%j==0){
+	                count++;
+	                break;
+	            }
+	        }
+	       if(count==0){
+	           System.out.print( i+ " is are prime number");
+	       }
+	    }
+	}
+}
+4.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+		int b=cs.nextInt();
+		while(a<=1)
+		a=a+1;
+	    for(int i=a;i<=b;i++){
+	        int count=0;
+	        for(int j=2;j<=i/2;j++){
+	            if(i%j==0){
+	                count++;
+	                break;
+	            }
+	        }
+	       if(count==0){
+	           System.out.println( i+ " is are prime number");
+	       }
+	    }
+	}
+}
+5.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+        int c=0,sum=0,d,n=a;
+        int temp = a;
+        while(a!=0){
+            a=a/10;
+            c++;
+        }
+        
+        while(n!=0){
+            d=n%10;
+            sum=sum+(int)Math.pow(d,c);
+            n=n/10;
+            
+        }
+        if(temp==sum){
+            System.out.println(sum+" is amstroging number");
+        }
+        else{
+            System.out.println(sum+" is not a amstroging number");
+        }
+        }
+}
+6.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+        for(int col=0;col<a;col++,System.out.println()){
+            for(int row=0;row<a;row++)
+             System.out.print("*");
+        }
+    }
+}
+7.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+        for(int row=0;row<a;row++){
+             System.out.print("*");
+        }
+    }
+}
+8.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+        for(int col=0;col<a;col++,System.out.println()){
+            for(int row=0;row<=col;row++)
+             System.out.print("*");
+        }
+    }
+}
+9.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+        for(int col=0;col<=a;col++,System.out.println()){
+            for(int row=0;row<a-col;row++)
+             System.out.print("*");
+        }
+    }
+}
+10.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+        for(int col=0;col<=a;col++,System.out.println()){
+            for(int row=0;row<2*col-1;row++)
+             System.out.print("*");
+        }
+    }
+}
+11.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int n=cs.nextInt();
+        for(int row=0;row<n;row++){
+            System.out.print("\n");
+            for(int col=0;col<row;col++)
+            System.out.print(" ");
+            for(int col=0;col<n;col++)
+             System.out.print("*");
+        
+        
+        }
+    }
+}
+12.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int n=cs.nextInt();
+        for(int row=0;row<=n;row++){
+            System.out.print("\n");
+            for(int col=0;col<=row;col++)
+            System.out.print("*");
+            for(int col=0;col<=n-row-1;col++)
+            System.out.print(" ");
+            for(int col=0;col<=row;col++)
+             System.out.print("*");
+        }
+    }
+}
+13.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int n=cs.nextInt();
+        for(int row=0;row<=n;row++){
+            System.out.print("\n");
+            for(int col=0;col<=n-row;col++)
+            System.out.print("*");
+            for(int col=0;col<=row-1;col++)
+            System.out.print(" ");
+            for(int col=0;col<=n-row;col++)
+             System.out.print("*");
+        }
+    }
+}
+14.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner cs=new Scanner(System.in);
+		int a=cs.nextInt();
+        for(int col=0;col<a-1;col++,System.out.println()){
+            for(int row=0;row<=col;row++)
+             System.out.print("*");
+        }
+        for(int col=0;col<a;col++,System.out.println()){
+            for(int row=0;row<a-col;row++)
+             System.out.print("*");
+        }
+    }
+}
