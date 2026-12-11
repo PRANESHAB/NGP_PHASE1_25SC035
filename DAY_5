@@ -184,3 +184,82 @@ class Main{
             System.out.print(arr[i]+" "); 
     }    
 }
+10.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int d;
+        int s=0,a,b=0,m=0,z=0;
+        if(n>0){
+            z=1;
+        }
+        else{
+            m=-n;
+            n=m;
+            z=1;
+        }
+        if(z==1){
+
+        }
+        while(n!=0){
+            a=n%10;
+            if(n>-1 && n<10)
+            b+=n;
+            s=s*10+a;
+            if(s>-1 && s<10)
+            b=s;
+            n=n/10;
+        }
+      
+            System.out.println(b);
+        }
+ 
+    }
+11.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int j;
+        int a=0;
+        int b=1;
+        int t=0;
+        for(j=1;j<n;j++){
+            t=a+b;
+            a=b;
+            b=t;
+
+            }
+            System.out.println(t);
+     }
+  }
+12.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int x=1;
+        int s=0;
+        for(int i=0;i<a;i++,System.out.println()){
+            if(i%2==0){
+                for(int j=0;j<a;j++){
+                    System.out.println(x++ +" ");
+                }
+            }
+            else{
+            for(int j=0;j<a;j++){
+                s=x+a-1;
+                System.out.print(s-j+" ");
+            }
+            x+=a;
+            }   
+    }
+}
+}
