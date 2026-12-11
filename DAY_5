@@ -160,3 +160,27 @@ class Main{
             System.out.print(arr[j]+" "); 
     }    
 }
+9.
+import java.util.*;
+class Main{
+    public static void main(String []args){
+      Scanner cs=new Scanner(System.in);
+        int b=cs.nextInt();
+        int s=0;
+        int e=b-1;
+        int i,j;
+        int temp=0;
+        int arr[]=new int[b];
+        for(i=0;i<b;i++)
+            arr[i]=cs.nextInt();
+            while(s<e){
+                 temp=arr[s];
+            arr[s]=arr[e];
+            arr[e]=temp;
+            s++;
+            e--;
+            }
+        for(i=0;i<b;i++)
+            System.out.print(arr[i]+" "); 
+    }    
+}
