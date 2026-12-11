@@ -76,3 +76,51 @@ class Main{
     }
 }
 }  
+5.
+import java.util.*;
+class Main{
+    public static void main(String []args){
+      Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();
+        int b=cs.nextInt();
+        int c=cs.nextInt();
+        int d=cs.nextInt();
+        int temp=0;
+        temp=a;
+        a=b;
+        b=temp;
+        System.out.println("By Useing temp a:"+a);
+        System.out.println("By Useing temp b:"+b);
+        c=c^d;
+        d=c^d;
+        c=c^d;
+        System.out.println("By xor c:"+c);
+        System.out.println("By xor d:"+d);
+}
+}
+6.
+import java.util.*;
+class Main{
+    public static void main(String []args){
+      Scanner cs=new Scanner(System.in);
+        int b=cs.nextInt();
+        int sum=0;
+        int i;
+        int c=0;
+        int o=0;
+        int arr[]=new int[b];
+        for(i=0;i<b;i++){
+            arr[i]=cs.nextInt();
+            sum+=arr[i];
+        }
+        for(i=0;i<b;i++){
+            if(arr[i]%2==0)
+                c++;
+            else
+                o++;
+        }
+        System.out.println("ODD: "+o); 
+        System.out.println("EVEN: "+c);
+        System.out.println(sum);
+}
+}
