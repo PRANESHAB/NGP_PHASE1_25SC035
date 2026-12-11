@@ -19,3 +19,22 @@ class Main{
 }//  ****
      *   *
      ****
+2.
+import java.util.*;
+class Main{
+    public static void main(String []args){                     
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();
+        int row,col;
+        for(row=0;row<a;row++,System.out.println()){
+            for(col=0;col<a;col++)
+            if(row==col ||row+col==a-1){
+                System.out.printf("*", col);
+            }
+            else{
+                 System.out.printf(" ", col);
+            }
+            
+        }
+    }
+}// 
