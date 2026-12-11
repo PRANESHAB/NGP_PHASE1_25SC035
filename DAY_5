@@ -124,3 +124,39 @@ class Main{
         System.out.println(sum);
 }
 }
+7.
+import java.util.*;
+class Main{
+    public static void main(String []args){
+      Scanner cs=new Scanner(System.in);
+        int b=cs.nextInt();
+        int sum=0;
+        int i;
+        int c=0;
+        float o=0;
+        int arr[]=new int[b];
+        for(i=0;i<b;i++)
+            arr[i]=cs.nextInt();
+        for(i=0;i<b;i++){
+            if(arr[i]%2==0 && arr[i]%3==0)
+                c++;
+                sum+=arr[i];
+        }
+    o=sum/c;
+    System.out.printf("avg : %.2f ",o);
+}
+}
+8.
+import java.util.*;
+class Main{
+    public static void main(String []args){
+      Scanner cs=new Scanner(System.in);
+        int b=cs.nextInt();
+        int i;
+        int arr[]=new int[b];
+        for(i=0;i<b;i++)
+            arr[i]=cs.nextInt();
+        for(int j=b-1;j>=0;j--)
+            System.out.print(arr[j]+" "); 
+    }    
+}
