@@ -38,3 +38,22 @@ class Main{
         }
     }
 }// 
+3.
+import java.util.*;
+class Main{
+    public static void main(String []args){
+        Scanner cs=new Scanner(System.in);
+        int a=cs.nextInt();
+        int row,col;
+        for(row=0;row<a;row++,System.out.println()){
+            for(col=0;col<a;col++)
+            if((row+col)%2==0){
+                System.out.printf("0", col);
+            }
+            else{
+                 System.out.printf("1", col);
+            }
+            
+        }
+    }
+}
