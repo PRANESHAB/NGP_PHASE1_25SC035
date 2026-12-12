@@ -15,3 +15,20 @@ class Main{
         System.out.println("Missing element:"+v);//2
 }
 }
+2.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner cs=new Scanner(System.in);
+        int n=cs.nextInt();//5
+        int arr[]=new int[n];
+        int i,j=0,sum=0,v;;
+        for(i=0;i<n;i++){
+            arr[i]=cs.nextInt();// 10,10,20,30,30
+            sum=sum+arr[i];
+            j=j^arr[i];
+        }
+        
+        System.out.println("Unqiue element:"+j);// 20
+}
+}
