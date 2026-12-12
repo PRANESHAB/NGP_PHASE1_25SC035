@@ -1,0 +1,17 @@
+1.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner cs=new Scanner(System.in);
+        int n=cs.nextInt();//5
+        int arr[]=new int[n];
+        int i,j=0,sum=0,v;;
+        for(i=0;i<n-1;i++){
+            arr[i]=cs.nextInt();
+            sum=sum+arr[i];//13
+        }
+        j=(n*(n-1))/2;//15
+        v=sum-j;//15-13
+        System.out.println("Missing element:"+v);//2
+}
+}
