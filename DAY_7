@@ -1,0 +1,20 @@
+1.NEXT()
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.next();// ngp cs
+		System.out.printf("Name: %s",a);// ngp
+	}
+}
+2.NEXTLINE()
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();//ngp cs 
+		System.out.printf("Name: %s",a);// ngp cs
+	}
+}
