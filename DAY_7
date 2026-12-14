@@ -103,3 +103,51 @@ class Main
 	    }
 	}
 }
+8.REVESER STRING
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();PRANESH
+	    String b=" ";
+	    for(char ch:a.toCharArray()){
+	        b=ch+b;
+	    }
+	    System.out.print(b);/HSENARP
+	}
+}
+9.BY OTHER FOR LOOP
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();
+	    String b=" ";
+	    for (int i = 0; i <a.length(); i++) {
+                 char ch = a.charAt(i);
+	             b=ch+b;
+	    }
+	    System.out.print(b);
+	}
+}// SAME OUTPUT
+10.UINQUE CHARATERS
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();//ABBNH
+	    int arr[]=new int[256];
+	    for (int i = 0; i <a.length(); i++) {
+                 char ch = a.charAt(i);
+                arr[ch]++;
+	    }
+	    for(int i=0;i<256;i++){
+	        if(arr[i]==1){
+	             System.out.print((char)i);//AHN
+	        }
+	    }
+	}
+}
