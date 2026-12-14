@@ -151,3 +151,22 @@ class Main
 	    }
 	}
 }
+11.LETTER WITH FREQUENCE
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();//AAAPHH
+	    int arr[]=new int[256];
+	    for (int i = 0; i <a.length(); i++) {
+                 char ch = a.charAt(i);
+                arr[ch]++;
+	    }
+	    for(int i=0;i<256;i++){
+	        if(arr[i]>1){
+	             System.out.println("the "+(char)i+" On The Value Is: "+arr[i]);//A 3 H 2
+	        }
+	    }
+	}
+}
