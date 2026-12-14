@@ -170,3 +170,24 @@ class Main
 	    }
 	}
 }
+12.Palidrome or Not
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();// prp
+	    int i;
+	    String b="";
+	    for (i = 0; i <a.length(); i++) {
+                 char ch = a.charAt(i);
+                 b=ch+b;
+	    }
+	    if(a.equals(b)){
+	        System.out.println("String Palidrome");// String palidrome
+	    }
+	    else{
+	        System.out.println("String a Not Palidrome");
+	    }
+	}
+}
