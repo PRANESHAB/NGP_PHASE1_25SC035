@@ -191,3 +191,43 @@ class Main
 	    }
 	}
 }
+13.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();
+	    String b=cs.nextLine();
+	    StringBuilder cs1=new StringBuilder(a);
+	    cs1.append(b);
+	    System.out.println(cs1);
+	}
+}
+14.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();
+	    int st=cs.nextInt();
+	    int ed=cs.nextInt();
+	    StringBuilder cs1=new StringBuilder(a);
+	    cs1.delete(st,ed);
+	    System.out.println(cs1);
+	}
+}
+15.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();
+	    int st=cs.nextInt();
+	    StringBuilder cs1=new StringBuilder(a);
+	    cs1.deleteCharAt(st);
+	    System.out.println(cs1);
+	}
+}
