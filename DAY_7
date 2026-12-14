@@ -18,3 +18,88 @@ class Main
 		System.out.printf("Name: %s",a);// ngp cs
 	}
 }
+3.NUMBER OF WORDS
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();// PRANESH AB NGP
+	    int b=0;
+	    for(char ch:a.toCharArray()){
+	         if(ch==' ')
+	         b++;
+	         
+	    }
+	    int c=b+1;// 3
+		System.out.print("Number Of Words:"+ c);// 3
+	}
+}
+4.NUMBER OF WORDS BY trim()
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine().trim();/ PRANESH AB NGP 
+	    int b=0;
+	    for(char ch:a.toCharArray()){
+	         if(ch==' ')
+	         b++;
+	         
+	    }
+	    int c=b+1;// 2+1
+		System.out.print("Number Of Words:"+ c);// 3
+	}
+}
+5. UPPER TO LOWER
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine().trim();
+	    int b=0;
+	    for(char ch:a.toCharArray()){
+	        ch=(char)(ch+32);
+	        System.out.print(ch);
+
+	    }
+	}
+}
+6. LOWER TO UPPER
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine().trim();
+	    int b=0;
+	    for(char ch:a.toCharArray()){
+	        ch=(char)(ch-32);
+	        System.out.print(ch);
+
+	    }
+	}
+}
+7.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();
+	    int b=0;
+	    for(char ch:a.toCharArray()){
+	        if(ch>='A' && ch<='Z'){
+	             System.out.print((char)(ch+32));
+	        }
+	        else if(ch>='a' && ch<='z'){
+	             System.out.print((char)(ch-32));
+	         }
+	         else{
+	             System.out.print(ch);
+	         }
+	    }
+	}
+}
