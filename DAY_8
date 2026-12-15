@@ -112,3 +112,30 @@ public class Main
 	   
 	}
 }
+5.INSERTION SORT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int n=cs.nextInt();
+	    int i,j,k,p;
+	    int arr[]=new int[n];
+	    for(i=0;i<n;i++){
+	        arr[i]=cs.nextInt();
+	    }
+	    for(i=1;i<n;i++){
+	        k=arr[i];
+	        j=i-1;
+	            while(j>=0 && arr[j]>k){
+	                arr[j+1]=arr[j];
+	                j--;
+	    }
+	    arr[j+1]=k;
+	    }
+	    for(i=0;i<n;i++){
+	         System.out.print(arr[i]+" ");
+	    }
+	   
+	}
+}
