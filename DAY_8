@@ -1,1 +1,114 @@
 1.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int n=cs.nextInt();
+	    int arr[]=new int[n];
+	    int flag=0;
+	    for(int i=0;i<n;i++){
+	        arr[i]=cs.nextInt();
+	    }
+	    int t=cs.nextInt();
+	        int low=0;
+	        int high=n-1;
+	        while(low<=high){
+	            int mid=0;
+	            mid=(low+high)/2;
+	            if(arr[mid]==t){
+	                System.out.println("Element Is Found");
+	                flag=1;
+	                break;
+	            }
+	            else if(arr[mid]<t){
+	                low=mid+1;
+	            }
+	            else{
+	                high=mid-1;
+	            }
+	            
+	            
+	    }
+	
+	if(flag==0){
+	                System.out.println("Element Not Found");
+	        }
+}
+}
+2.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    String a=cs.nextLine();
+	    String []n=a.split(" ");
+	    String c="";
+	    int len=0;
+	    for(String  x : n){
+	        if(x.length()>c.length()){
+	            c=x;
+	            len=c.length();
+	        }
+	    }
+	    System.out.println(c);
+	    System.out.println(len);
+	}
+}
+3.BUBBLE SORT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int n=cs.nextInt();// 4
+	    int arr[]=new int[n];
+	    for(int i=0;i<n;i++){
+	        arr[i]=cs.nextInt();// 9 6 3 1
+	    }
+	    for(int i=0;i<n;i++){
+	        for(int j=0;j<n-1;j++){
+	            if(arr[j]>arr[j+1]){
+	                int temp=arr[j];
+	                arr[j]=arr[j+1];
+	                arr[j+1]=temp;
+	            }
+	        }
+	    }
+	    for(int i=0;i<n;i++){
+	         System.out.print(arr[i]+" ");//1 3 6 9
+	    }
+	   
+	}
+}
+4.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int n=cs.nextInt();
+	    int i,j;
+	    int arr[]=new int[n];
+	    for(i=0;i<n;i++){
+	        arr[i]=cs.nextInt();
+	    }
+	    for(i=0;i<n-1;i++){
+	        int mid=i;
+	   for(j=i+1;j<n;j++){
+	            if(arr[mid]>arr[j]){
+	           mid=j;
+	            }
+
+	                int temp=arr[i];
+	                arr[i]=arr[mid];
+	                arr[mid]=temp;
+	    }
+	    }
+	    for(i=0;i<n;i++){
+	         System.out.print(arr[i]+" ");
+	    }
+	   
+	}
+}
