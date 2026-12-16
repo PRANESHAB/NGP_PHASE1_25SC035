@@ -125,3 +125,25 @@ class Main
 	    Main obj1=new Main(i);
 	}
 }
+7.
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner cs=new Scanner(System.in);
+        int n=cs.nextInt();
+        int x=0;
+        for(int i=1;i<n/2;i++){
+            if(i*i==n){
+                x=1;
+                System.out.println("Perfect Square");
+                break;
+            }
+        }
+        if(x==0){
+            System.out.println("Not Perfect Square");
+    }    }
+	public static void main(String[] args) {
+	    Main c=new Main();
+	    c.ps();
+	}
+}
