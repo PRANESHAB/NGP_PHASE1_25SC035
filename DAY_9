@@ -1,0 +1,106 @@
+1.
+class Main
+{
+    int a;
+    String b;
+    Main()
+    {
+        System.out.println(a+" "+b);
+    }
+	public static void main(String[] args) {
+	    Main obj=new Main();
+		System.out.println("Hello World");
+	}
+}
+2.
+  import java.util.*;
+class Main
+{
+    int a;
+    String b;
+    Main(int i,String j)
+    {
+        this.a=i;
+        this.b=j;
+        System.out.println(a+" "+b);
+    }
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int i=obj.nextInt();
+	    String j=obj.nextLine();
+	    Main obj1=new Main(i,j);
+	}
+}
+3.
+  import java.util.*;
+class Main
+{
+    int a;
+    int b;
+    int c;
+    Main(int i,int j)
+    {
+        this.a=i;
+        this.b=j;
+    }
+    Main (Main obj1){
+        obj1.c=obj1.a*28;
+    }
+    void area()
+    {
+        System.out.println(c);
+    }
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int i=obj.nextInt();
+	    int j=obj.nextInt();
+	    Main obj1=new Main(i,j);
+	    Main obj2=new Main(obj1);
+	    obj1.area();
+	}
+}
+4.
+  import java.util.*;
+class Main
+{
+    int a;
+    int b;
+    int c;
+    Main(int i,int j)
+    {
+        this.a=i;
+        this.b=j;
+        c=a*b;
+        System.out.println(c);
+    }
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int i=obj.nextInt();
+	    int j=obj.nextInt();
+	    Main obj1=new Main(i,j);
+	}
+}
+5.
+   import java.util.*;
+class Main
+{
+    int a;
+    int b;
+    int c;
+    float d;
+    Main(int i,int j,int k)
+    {
+        this.a=i;
+        this.b=j;
+        this.c=k;
+        d=a*b*c/100;
+        System.out.println(d);
+    }
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	    int i=obj.nextInt();
+	    int j=obj.nextInt();
+	    int k=obj.nextInt();
+	    Main obj1=new Main(i,j,k);
+	}
+}
