@@ -27,8 +27,6 @@ public class Main
 	            else{
 	                high=mid-1;
 	            }
-	            
-	            
 	    }
 	
 	if(flag==0){
