@@ -311,3 +311,45 @@ class Main
         System.out.println("Balance after withdraw "+obj.getBalance());
     }
 }
+9.
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int v= sc.nextInt();
+        int result = n+v;
+        System.out.println("Initial Balance: "+n);
+        System.out.println("Final Balance: "+result);
+        sc.close();
+    }
+}
+10.
+import java.util.*;
+public class Main{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++,System.out.println()){
+            String ro=sc.next();
+            String na=sc.next();
+            System.out.print("Name: "+na);
+            System.out.print(" Role: "+ro);
+            if(ro.equals("Manager")){
+            int sal=sc.nextInt();
+            int ti=sc.nextInt();
+            System.out.print(" Salary: "+(sal+ti*1000));
+            System.out.printf("\nManaging a team of %d members",ti);
+            }
+            else{
+                int sal=sc.nextInt();
+                int ti=sc.nextInt();
+                int tot=ti*200;
+                System.out.print(" Salary: "+(sal+tot));
+                System.out.printf("\n Coding for %d extra hours",ti);
+            }
+        }
+        sc.close();
+}
+}
