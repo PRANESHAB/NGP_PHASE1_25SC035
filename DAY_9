@@ -147,3 +147,25 @@ class Main{
 	    c.ps();
 	}
 }
+8.
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner cs=new Scanner(System.in);
+        int n=cs.nextInt();
+        int x=0;
+        for(int i=1;i<n/2;i++){
+            if(i*i*i==n){
+                x=1;
+                System.out.println("Perfect Cube");
+                break;
+            }
+        }
+        if(x==0){
+            System.out.println("Not Perfect Cube");
+    }    }
+	public static void main(String[] args) {
+	    Main c=new Main();
+	    c.ps();
+	}
+}
