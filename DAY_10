@@ -15,6 +15,7 @@ class son extends father{
 }
 class Main{
     public static void main (String[] args) {
+    System.out.println("---Mulitiple inheritance---");
         son d=new son();
         System.out.println("Son Properties");
         d.gn1();
@@ -43,6 +44,7 @@ class father extends grandfather{
 }
 class Main{
     public static void main (String[] args) {
+     System.out.println("---Single inheritance---");
         father b=new father();
         System.out.println("father Properties");
         b.gn2();
@@ -51,5 +53,261 @@ class Main{
         grandfather c=new grandfather();
         c.gn1();
         
+    }
+}
+3.
+class father{
+    void gn1(){
+        System.out.println("a");
+    }
+}
+class son extends father{
+    void gn2(){
+        System.out.println("k");
+    }
+}
+class dou extends father{
+    void gn3(){
+        System.out.println("l");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+    System.out.println("---Mulitilevel inheritance---");
+    son b=new son();
+        System.out.println("Son Properties");
+        b.gn2();
+        b.gn1();
+    dou c=new dou();
+        System.out.println("Dou Properties");
+        c.gn3();
+        c.gn1();
+    }
+}
+4.
+class grandfather{
+    void gn1(){
+        System.out.println("a");
+    }
+}
+class father extends grandfather{
+    void gn2(){
+        System.out.println("k");
+    }
+}
+class mother extends father{
+    void gn21(){
+        System.out.println("j");
+    }
+}
+class son extends father{
+    void gn3(){
+        System.out.println("l");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+    System.out.println("---Hybrid inheritance---");
+    son b=new son();
+        System.out.println("Son Properties");
+        b.gn1();
+        b.gn2();
+        b.gn3();
+    mother c=new mother();
+        System.out.println("Mother Properties");
+        c.gn1();
+        c.gn2();
+        c.gn21();
+    father d=new father();
+        System.out.println("Father Properties");
+        d.gn1();
+        d.gn2();
+    grandfather e=new grandfather();
+        System.out.println("Grandfather Properties");
+        e.gn1();
+    }
+}
+5.
+final class grandfather{
+    void gn1(){
+        System.out.println("Sliver");
+    }
+}
+class father extends grandfather{
+    void gn2(){
+        System.out.println("Gold");
+    }
+}
+class mother extends father{
+    void gn21(){
+        System.out.println("Cash");
+    }
+}
+class son extends father{
+    void gn3(){
+        System.out.println("Diomand");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("---Hybrid inheritance---");
+    son b=new son();
+        System.out.println("Son Properties: ");
+        b.gn1();
+        b.gn2();
+        b.gn3();
+    mother c=new mother();
+        System.out.println("Mother Properties: ");
+        c.gn1();
+        c.gn2();
+        c.gn21();
+    father d=new father();
+        System.out.println("Father Properties: ");
+        d.gn1();
+        d.gn2();
+    grandfather e=new grandfather();
+        System.out.println("Grandfather Properties: ");
+        e.gn1();
+    }
+}
+6.
+class grandfather{
+    void gn1(){
+        System.out.println("Sliver");
+    }
+}
+class father extends grandfather{
+    final void gn2(){
+        System.out.println("Gold");
+    }
+}
+class mother extends father{
+    void gn2(){
+        System.out.println("Cash");
+    }
+}
+class son extends father{
+    void gn3(){
+        System.out.println("Diomand");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("---Hybrid inheritance---");
+    son b=new son();
+        System.out.println("Son Properties: ");
+        b.gn1();
+        b.gn2();
+        b.gn3();
+    mother c=new mother();
+        System.out.println("Mother Properties: ");
+        c.gn1();
+        c.gn2();
+        c.gn21();
+    father d=new father();
+        System.out.println("Father Properties: ");
+        d.gn1();
+        d.gn2();
+    grandfather e=new grandfather();
+        System.out.println("Grandfather Properties: ");
+        e.gn1();
+    }
+}
+7.
+class grandfather{
+    void gn1(){
+        System.out.println("Sliver");
+    }
+}
+class father extends grandfather{
+    void gn2(){
+        System.out.println("Gold");
+    }
+}
+class mother extends father{
+    void gn21(){
+        System.out.println("Cash");
+    }
+}
+class son extends father{
+    void gn3(){
+        System.out.println("Diomand");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("---Hybrid inheritance---");
+    son b=new son();
+        System.out.println("Son Properties: ");
+        b.gn1();
+        b.gn2();
+        b.gn3();
+    mother c=new mother();
+        System.out.println("Mother Properties: ");
+        c.gn1();
+        c.gn2();
+        c.gn21();
+    father d=new father();
+        System.out.println("Father Properties: ");
+        d.gn1();
+        d.gn2();
+    grandfather e=new grandfather();
+        System.out.println("Grandfather Properties: ");
+        e.gn1();
+        final int a=40;
+        a=20;
+        System.out.println(a);
+    }
+}
+8.
+class BankAccount
+{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance)
+    {
+        this.accountHolder=name;
+        if(balance>=0)
+        this.balance=balance;
+    }
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
+    }
+}
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
     }
 }
