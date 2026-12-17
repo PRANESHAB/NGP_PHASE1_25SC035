@@ -1,0 +1,32 @@
+class grandfather{
+    void gn1(){
+        System.out.println("a");
+    }
+}
+class father extends grandfather{
+    void gn2(){
+        System.out.println("b");
+    }
+}
+class son extends father{
+    void gn3(){
+        System.out.println("c");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        son d=new son();
+        System.out.println("Son Properties");
+        d.gn1();
+        d.gn2();
+        d.gn3();
+        father b=new father();
+        System.out.println("father Properties");
+        b.gn2();
+        b.gn1();
+        System.out.println("grandfather Properties");
+        grandfather c=new grandfather();
+        c.gn1();
+        
+    }
+}
