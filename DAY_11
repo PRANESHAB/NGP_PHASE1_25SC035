@@ -101,3 +101,71 @@ class Main{
         u.pay();
     }
 }
+3.
+import java.util.*;
+class Shape{
+    void calculateArea()
+    {
+        System.out.println();
+    }
+     
+}   
+class Circle extends Shape{
+    void calculateArea()
+    {
+        Scanner cs=new Scanner(System.in);
+        final double n=3.14;
+        System.out.println("Shape Is Circle");
+        System.out.print("Enter the radius: ");
+        double r=cs.nextDouble();
+        System.out.println("Area Of Circle: "+(n*r*r));
+    }
+        
+}
+class Rectangle extends Shape{
+    void calculateArea()
+    {
+        Scanner cs=new Scanner(System.in);
+        System.out.println("\nShape Is Rectangle");
+        System.out.print("Enter the length: ");
+        int l=cs.nextInt();
+        System.out.print("Enter the breath: ");
+        int b=cs.nextInt();
+        System.out.println("Area Of Rectangle: "+(l*b));
+    }
+}
+class Triangle extends Shape{
+    void calculateArea()
+    {
+        Scanner cs=new Scanner(System.in);
+        System.out.println("\nShape Is Triangle");
+        System.out.print("Enter the base: ");
+        int b=cs.nextInt();
+        System.out.print("Enter the height: ");
+        int h=cs.nextInt();
+        System.out.println("Area of Triangle: "+(0.5*b*h));
+    }
+}
+class Main{
+    public static void main(String[] args) {
+        Scanner cs=new Scanner(System.in);
+        System.out.println("Enter The Choice:\n1.Circle\n2.Rectangle\n3.Triangle");
+        int d=cs.nextInt();
+        switch(d){
+            case 1:
+                Shape a= new Circle();
+                a.calculateArea();
+                break;
+            case 2:
+                Shape b= new Rectangle();
+                b.calculateArea();
+                break;
+            case 3:
+                Shape c= new Triangle();
+                c.calculateArea();
+                break;
+            default:
+            System.out.println("Invali Choice");
+        }
+    }
+}
