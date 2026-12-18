@@ -72,3 +72,32 @@ class Student{
 s.display(total);    
 }
 }
+2.Overrideing
+class Payment{
+    void pay()
+    {
+        System.out.println("Payment should be processed by bank");
+    }
+     
+}   
+class Gpay extends Payment{
+    void pay()
+    {
+        System.out.println("Pin is requried");
+    }
+        
+}
+class Creditcard extends Payment{
+    void pay()
+    {
+        System.out.println("Number requried");
+    }
+}
+class Main{
+    public static void main(String[] args) {
+        Payment g= new Gpay();
+        g.pay();
+        Payment u= new Creditcard();
+        u.pay();
+    }
+}
