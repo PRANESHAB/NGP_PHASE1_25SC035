@@ -221,3 +221,73 @@ class Main
 	    j.display();
 	}
 }
+5.
+import java.util.*;
+
+class Student {
+    String name;
+    int age, roll;
+
+    Student(String n, int a, int r) {
+        name = n;
+        age = a;
+        roll = r;
+    }
+}
+
+class Marks extends Student {
+    int m1, m2, m3;
+
+    Marks(String n, int a, int r, int x, int y, int z) {
+        super(n, a, r);
+        m1 = x;
+        m2 = y;
+        m3 = z;
+    }
+}
+
+class Result extends Marks {
+
+    Result(String n, int a, int r, int x, int y, int z) {
+        super(n, a, r, x, y, z);
+    }
+
+    void display() {
+        System.out.println("Student Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("Roll Number: " + roll);
+        System.out.println("Subject 1: " + m1);
+        System.out.println("Subject 2: " + m2);
+        System.out.println("Subject 3: " + m3);
+        System.out.println("Total Marks: " + (m1 + m2 + m3));
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Name: ");
+        String n = sc.next();
+
+        System.out.print("Enter Age: ");
+        int a = sc.nextInt();
+
+        System.out.print("Enter Roll Number: ");
+        int r = sc.nextInt();
+
+        System.out.print("Enter Mark 1: ");
+        int x = sc.nextInt();
+
+        System.out.print("Enter Mark 2: ");
+        int y = sc.nextInt();
+
+        System.out.print("Enter Mark 3: ");
+        int z = sc.nextInt();
+
+        Result obj = new Result(n, a, r, x, y, z);
+        obj.display();
+
+        sc.close();
+    }
+}
