@@ -291,3 +291,30 @@ public class Main {
         sc.close();
     }
 }
+6.
+interface Camera
+{
+    void photo();
+}
+interface Music
+{
+    void playsongs();
+}
+class Vivo implements Camera,Music
+{
+public void photo()
+    {
+        System.out.println("Clarity is good");
+    }
+public void playsongs()
+    {
+        System.out.println("Suound is good");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Vivo obj=new Vivo();
+        obj.photo();
+        obj.playsongs();
+    }
+}
