@@ -169,3 +169,55 @@ class Main{
         }
     }
 }
+4.
+import java.util.*;
+class Student{
+    String a;
+    int b,c;
+    void getStudent()
+    {
+        Scanner cs=new Scanner(System.in);
+        System.out.println("Enter the Name Of Student: ");
+        a=cs.next();
+        System.out.println("Enter The Age Of Student: ");
+        b=cs.nextInt();
+        System.out.println("Enter The Roll Number Of Student: ");
+        c=cs.nextInt();
+    }
+}
+
+class Marks extends Student{
+    int m1,m2,m3;
+    void getMarks()
+    {    
+        Scanner cs=new Scanner(System.in);
+        System.out.println("Enter The Mark1: ");
+        m1=cs.nextInt();
+        System.out.println("Enter The Mark2: ");
+        m2=cs.nextInt();
+        System.out.println("Enter The Mark3: ");
+        m3=cs.nextInt();
+        
+    }
+}
+class Result extends Marks{
+    void display()
+    {
+        System.out.println("Student Name: "+a);
+        System.out.println("Age: "+b);
+        System.out.println("Roll Number: "+c);
+        System.out.println("Subject 1: "+m1);
+        System.out.println("Subject 2: "+m2);
+        System.out.println("Subject 3: "+m3);
+        System.out.println("Total Marks: "+(m1+m2+m3));
+    }
+ }
+class Main
+{
+	public static void main(String[] args) {
+	    Result j=new Result();
+	    j.getStudent();
+	    j.getMarks();
+	    j.display();
+	}
+}
