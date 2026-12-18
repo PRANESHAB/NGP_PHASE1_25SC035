@@ -1,0 +1,74 @@
+1.
+import java.util.*;
+class Student{
+     String StdName;
+     int RegNumber;
+     Student(String sn,int rn)
+     {
+         this.StdName=sn;
+         this.RegNumber=rn;
+     }
+        int calculateTotal(int m1,int m2) {
+            return m1+m2;
+        }
+        int calculateTotal(int m1,int m2,int m3){
+            return m1+m2+m3;
+        }
+        int calculateTotal(int m1,int m2,int m3,int m4){
+            return m1+m2+m3+m4;
+        }
+         void display(int total)
+    {
+        System.out.println(" -----student details-------");
+        System.out.println("Student Name: "+StdName);
+ System.out.println("Student Register Name: "+RegNumber);
+        System.out.println("Total Marks : "+total);
+        
+    }
+    public static void main(String[] args) {
+        Scanner cs=new Scanner(System.in);
+        System.out.print("Enter The Student Name: ");
+        String sn=cs.nextLine();
+        System.out.print("Enter The Register Number: ");
+        int rn=cs.nextInt();
+        Student s=new Student(sn,rn);
+        System.out.print("Enter The NUmber Of Subject: ");
+        int n=cs.nextInt();
+        
+        int total=0;
+        int m1,m2,m3,m4;
+        switch(n){
+            case 2:
+                System.out.print("Enter Marks1: ");
+                m1=cs.nextInt();
+                System.out.print("Enter Marks2: ");
+                m2=cs.nextInt();
+                total=s.calculateTotal(m1,m2);
+                break;
+            case 3:
+                System.out.print("Enter Marks1: ");
+                m1=cs.nextInt();
+                System.out.print("Enter Marks2: ");
+                m2=cs.nextInt();
+                System.out.print("Enter Marks3: ");
+                m3=cs.nextInt();
+                total=s.calculateTotal(m1,m2,m3);
+                break;
+            case 4:
+                System.out.print("Enter Marks1: ");
+                m1=cs.nextInt();
+                System.out.print("Enter Marks2: ");
+                m2=cs.nextInt();
+                System.out.print("Enter Marks3: ");
+                m3=cs.nextInt();
+                System.out.print("Enter Marks4: ");
+                m4=cs.nextInt();
+                total=s.calculateTotal(m1,m2,m3,m4);
+                break;
+            default:
+            System.out.print("Ivalid Choice");
+            break;   
+        }
+s.display(total);    
+}
+}
