@@ -318,3 +318,42 @@ class Main{
         obj.playsongs();
     }
 }
+7.
+import java.util.*;
+interface Payment {
+    void pay(double amount);
+}
+class GooglePay implements Payment {
+    public void pay(double amount) {
+        System.out.println("Payment Method: Google Pay");
+        System.out.println("Amount Paid: Rs. " + amount);
+    }
+}
+class CreditCard implements Payment {
+    public void pay(double amount) {
+        System.out.println("Payment Method: Credit Card");
+        System.out.println("Amount Paid: Rs. " + amount);
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter payment amount: ");
+        double amount = sc.nextDouble();
+        System.out.println("1. Google Pay");
+        System.out.println("2. Credit Card");
+        System.out.print("Enter your choice: ");
+        int choice = sc.nextInt();
+        if (choice == 1) {
+            Payment p = new GooglePay();
+            p.pay(amount);
+        }
+        else if (choice == 2) {
+            Payment b = new CreditCard();
+            b.pay(amount);
+        }
+        else {
+            System.out.println("Invalid choice");
+        }
+    }
+}
