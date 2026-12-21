@@ -272,3 +272,33 @@ public class Shopping
 		    System.out.println("Final Bill Amount: Rs. "+(sum-c));
 	}
 }
+14.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    Stack <Integer> m=new Stack();
+	    int a=cs.nextInt();
+	    int i;
+	    for(i=0;i<a;i++){
+	        m.push(cs.nextInt());
+	    }
+		System.out.println(m);
+		System.out.println("After the poping of Elemnt: "+m.pop());
+		System.out.println("After poping: "+m);
+		System.out.println("Peek of element: "+m.peek());
+		int b=cs.nextInt();
+		System.out.println("Sreach: "+m.search(b));
+		System.out.println("Sreach: "+m.empty());
+		int c=cs.nextInt();
+		System.out.println("Sreach: "+m.add(c));
+	    int d=cs.nextInt();
+	    int e=cs.nextInt();
+		System.out.println("Sreach: "+m.set(d,e));
+		int t=cs.nextInt();
+		System.out.println("Sreach: "+m.contanis(t));
+		int r=cs.nextInt();
+		System.out.println("Sreach: "+m.remove(r));
+	}
+}
