@@ -12,3 +12,141 @@ public class Main
 		System.out.println(n);//[10,20,3.14,a,hello]
 	}
 }
+2.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner cs=new Scanner(System.in);
+	    int i;
+	    int n=cs.nextInt();
+	    for(i=0;i<n;i++){
+	        obj.add(cs.next());
+	    }
+		System.out.println(obj);
+	}
+}
+3.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList <Integer> obj=new ArrayList();
+	    Scanner cs=new Scanner(System.in);
+	    int i;
+	    int n=cs.nextInt();
+	    for(i=0;i<n;i++){
+	        obj.add(cs.nextInt());
+	    }
+		System.out.println(obj);
+	}
+}
+4.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList <Integer> obj=new ArrayList();
+	    Scanner cs=new Scanner(System.in);
+	    obj.add(88);
+	    obj.add(73);
+		System.out.println(obj);//[88,73]
+	}
+}
+5.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner cs=new Scanner(System.in);
+	    int i;
+	    int n=cs.nextInt();
+	    for(i=0;i<n;i++){
+	        obj.add(cs.next());
+	    }
+		System.out.println(obj);
+		obj.add(1,50);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+	}
+}
+6.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner cs=new Scanner(System.in);
+	    obj.add(53);
+	    obj.add(667);
+	    obj.add('f');
+	    obj.add("heelo");
+	    obj.add(3.14);
+		System.out.println(obj);
+		obj.add(1,50);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+	}
+}
+7.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner cs=new Scanner(System.in);
+	    obj.add(53);
+	    obj.add(667);
+	    obj.add('f');
+	    obj.add("heelo");
+	    obj.add(3.14);
+		System.out.println(obj);
+		obj.set(1,50);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+	}
+}
+8.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner cs=new Scanner(System.in);
+	    int i;
+	    int n=cs.nextInt();
+	    for(i=0;i<n;i++){
+	        obj.add(cs.next());
+	    }
+		System.out.println(obj);
+		int g=cs.nextInt();
+		int d=cs.nextInt();
+		obj.set(g,d);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+	}
+}
+9.
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    ArrayList obj=new ArrayList();
+	    Scanner cs=new Scanner(System.in);
+	    int i;
+	    int n=cs.nextInt();
+	    for(i=0;i<n;i++){
+	        obj.add(cs.next());
+	    }
+		System.out.println(obj);
+		int g=cs.nextInt();
+		int d=cs.nextInt();
+		obj.set(g,d);
+		System.out.println(obj);
+		System.out.println(obj.get(3));
+		System.out.println(obj.remove(Integer.valueOf(100)));
+		System.out.println(obj.size());
+	}
+}
