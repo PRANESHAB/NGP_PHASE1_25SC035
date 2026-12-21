@@ -213,3 +213,62 @@ public class Main
 	    
 	}
 }
+12.
+import java.util.*;
+public class Student
+{
+	public static void main(String[] args) {
+	    ArrayList<Integer> m=new ArrayList();
+	    Scanner obj=new Scanner(System.in);
+	    int i,sum=0;
+	    int n=obj.nextInt();
+	    for(i=0;i<n;i++){
+	        m.add(obj.nextInt());
+	    }
+		System.out.println("Student Marks:"+m);
+		for(int j:m){
+		    sum=sum+j;
+		}
+		System.out.println(sum);
+		System.out.println(sum/n);
+	}
+}
+13.
+import java.util.*;
+public class Shopping
+{
+	public static void main(String[] args) {
+	    ArrayList<Integer> m=new ArrayList();
+	    Scanner obj=new Scanner(System.in);
+	    int i,c=0,sum=0,d=0;
+	    int n=obj.nextInt();
+	    for(i=0;i<n;i++){
+	        m.add(obj.nextInt());
+	    }
+		for(int j:m){
+		    sum=sum+j;
+		}
+		if(sum<1000){
+		   System.out.println("Product Prices: "+m);
+		   System.out.println("No Discount");
+		   System.out.println("Final Bill Amount: Rs. "+sum);
+		}
+		else if(sum<3000){
+		    c=sum*10/100;
+		    d=10;
+		}
+		else if(sum<5000){
+		    c=sum*15/100;
+		    d=15;
+		}
+		else if(sum>=5000){
+		    c=sum*20/100;
+		    d=20;
+		}
+		   System.out.println("Product Prices: "+m);
+		    System.out.println("Total Amount: "+sum);
+		    System.out.println("Discount "+d+"%");
+		    System.out.println("Discount Amount: Rs. "+c);
+		    System.out.println("Final Bill Amount: Rs. "+(sum-c));
+	}
+}
