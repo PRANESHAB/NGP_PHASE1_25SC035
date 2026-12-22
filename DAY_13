@@ -95,4 +95,51 @@ class Main
 		lm.removeAll(lm2);
 		System.out.println("It After deleing  element: "+lm);
 	}
-}s
+}
+6.  TREE SET
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    TreeSet<Integer> tm=new TreeSet();
+	    TreeSet<Integer>tm2=new TreeSet();
+	    tm.add(20);
+	    tm.add(10);
+	    tm.add(30);
+	    tm2.add(30);
+	    tm2.add(100);
+	    tm2.add(90);
+		System.out.println(tm);
+		Iterator<Integer> it = tm.iterator();
+		System.out.println(it);
+		System.out.println("It Contains element: "+tm.size());
+		tm.remove(10);
+		System.out.println("After Remove: "+tm);
+		System.out.println("It Contains element: "+tm.contains(20));
+		System.out.println("It Chaek the element is Present: "+tm.isEmpty());
+		tm.retainAll(tm2);
+		System.out.println("It common elements between two collections element: "+tm);
+		tm.addAll(tm2);
+		System.out.println("It Ater adding all element: "+tm);
+		tm.removeAll(tm2);
+		System.out.println("It After deleing  element: "+tm);
+		TreeSet<Integer> tn=new TreeSet();
+	    tn.add(20);
+	    tn.add(10);
+	    tn.add(30);
+	    tn.add(30);
+	    tn.add(100);
+	    tn.add(90);
+	    System.out.println("Smallest Element: "+tn.first());
+	    System.out.println("Largest Element: "+tn.last());
+	    System.out.println("greater than the specified element: "+tn.higher(40));
+	    System.out.println("lessthen than the specified element: "+tn.lower(40));
+	    System.out.println("smallest element greater than or equal to the specified element: "+tn.ceiling(15));
+	    System.out.println("largest element smaller than or equal to the specified element: "+tn.floor(25));
+	    System.out.println("The starting value is included and the ending value is excluded by default: "+tn.subSet(10, 30));
+	    System.out.println("reverse-order: "+tn.descendingSet());
+	    System.out.println("Removes and returns the first (smallest) element: "+tn.pollFirst());
+	    System.out.println("Removes and returns the last (largest) element: "+tn.pollLast());
+	    
+	}
+}
