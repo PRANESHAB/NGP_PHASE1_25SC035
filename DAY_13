@@ -40,3 +40,31 @@ class Main
 		System.out.println(m);
 	}
 }
+4.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    HashSet<Integer> m=new HashSet();
+	    HashSet<Integer>m2=new HashSet();
+	    m.add(10);
+	    m.add(20);
+	    m.add(30);
+	    m2.add(30);
+	    m2.add(40);
+		System.out.println(m);
+		Iterator<Integer> it = m.iterator();
+		System.out.println(it);
+		System.out.println("It Contains element: "+m.size());
+		m.remove(10);
+		System.out.println("After Remove: "+m);
+		System.out.println("It Contains element: "+m.contains(20));
+		System.out.println("It Chaek the element is Present: "+m.isEmpty());
+		m.retainAll(m2);
+		System.out.println("It common elements between two collections element: "+m);
+		m.addAll(m2);
+		System.out.println("It Ater adding all element: "+m);
+		m.removeAll(m2);
+		System.out.println("It After deleing  element: "+m);
+	}
+}
