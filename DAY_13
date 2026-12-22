@@ -68,3 +68,31 @@ class Main
 		System.out.println("It After deleing  element: "+m);
 	}
 }
+5.
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+	    LinkedHashSet<Integer> lm=new LinkedHashSet();
+	    LinkedHashSet<Integer>lm2=new LinkedHashSet();
+	    lm.add(10);
+	    lm.add(20);
+	    lm.add(30);
+	    lm2.add(30);
+	    lm2.add(40);
+		System.out.println(lm);
+		Iterator<Integer> it = lm.iterator();
+		System.out.println(it);
+		System.out.println("It Contains element: "+lm.size());
+		lm.remove(10);
+		System.out.println("After Remove: "+lm);
+		System.out.println("It Contains element: "+lm.contains(20));
+		System.out.println("It Chaek the element is Present: "+lm.isEmpty());
+		lm.retainAll(lm2);
+		System.out.println("It common elements between two collections element: "+lm);
+		lm.addAll(lm2);
+		System.out.println("It Ater adding all element: "+lm);
+		lm.removeAll(lm2);
+		System.out.println("It After deleing  element: "+lm);
+	}
+}s
