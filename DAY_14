@@ -118,4 +118,18 @@ public static void main(String[] args) {
     }
        
 }
-
+8.
+import java.util.*;
+public class Main{
+    static int pow(int x,int n){
+        if(n==0)
+        return 1;
+        return x*pow(x,n-1);
+    }
+public static void main(String[] args) {
+    Scanner cs=new Scanner(System.in);
+    int n=cs.nextInt();//n is base
+    int m=cs.nextInt();//m is expontional
+    System.out.println(pow(n,m));
+    }
+}
