@@ -1,4 +1,4 @@
-1.Recursion 
+1.Recursion Head
 class Main
 {
 static void display(int n)
@@ -7,6 +7,22 @@ static void display(int n)
     {
         display(n-1);
         System.out.print(n+" ");
+    }
+}
+public static void main(String[] args) {
+	    int n=3;
+	    display(n);
+	}
+}
+2. Tail
+class Main
+{
+static void display(int n)
+{
+    if(n>0)
+    {
+        System.out.print(n+" ");
+        display(n-1);
     }
 }
 public static void main(String[] args) {
