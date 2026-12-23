@@ -82,3 +82,23 @@ public static void main(String[] args) {
 	System.out.print("fib Of numbers: "+fib(n)); 
 	}
 }
+6.
+import java.util.*;
+class Main
+{
+static void fun(int n)
+{
+    if(n==0)
+       return;
+       fun(n-1);
+       fun(n-1);
+       System.out.print("*");
+    }
+public static void main(String[] args) {
+    Scanner cs=new Scanner(System.in);
+    int n=cs.nextInt();
+    fun(n);
+    }
+       
+}
+
