@@ -30,3 +30,21 @@ public static void main(String[] args) {
 	    display(n);
 	}
 }
+3.Sum Of natural numbers
+import java.util.*;
+class Main
+{
+static int sum(int n)
+{
+    if(n==0)
+       return 0;
+       int i=sum(n-1);
+        return n+i;
+        
+    }
+public static void main(String[] args) {
+    Scanner cs=new Scanner(System.in);
+    int n=cs.nextInt();
+	System.out.print("Sum Of natural numbers: "+sum(n)); 
+	}
+}
