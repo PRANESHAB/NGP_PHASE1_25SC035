@@ -43,3 +43,29 @@ public class Main
 	 
     }
 }
+3.
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        ArrayList <String> n=new ArrayList();
+        m.add("Suger");
+        m.add("Rice");
+        m.add("Ragi");
+        m.add("Banana");
+        m.add("Rava");
+        String b=sc.next();
+        for(String j:m){
+            if(j.equalsIgnoreCase(b)){
+                int r=45;
+                int q=cs.nextInt();
+            }
+            else if(j.equalsIgnoreCase(b)){
+                int r=600;
+                int q=cs.nextInt();
+            }
+        }
+        System.out.println(b);
+        System.out.println(q);
+        System.out.println(r*q);
+    }
+}
