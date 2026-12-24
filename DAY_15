@@ -95,3 +95,32 @@ class Main
 	    System.out.print(j+" ");
     }
 }
+5.
+import java.util.*;
+class Main
+{ 
+    static int pow(int arr[],int n,int m,int fm){
+        if(n==arr.length)
+        return fm;
+        if(arr[n]==0){
+            m++;
+            if(m>fm)
+                fm=m;
+        }
+        else
+        m=0;
+        return pow(arr,n+1,m,fm);
+    }
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int n=cs.nextInt();
+	    int i;
+	    int arr[]=new int[n];
+	    for(i=0;i<n;i++)
+	        arr[i]=cs.nextInt();
+	        int s=0;
+	        int e=n-1;
+	    System.out.println(pow(arr,0,0,0));
+	    
+    }
+}
