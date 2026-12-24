@@ -69,3 +69,28 @@ class Main{
         System.out.println(r*q);
     }
 }
+4.
+import java.util.*;
+class Main
+{ 
+    static int pow(int arr[],int s,int e){
+        if(s>=e)
+        return 0;
+        int temp=arr[s];
+        arr[s]=arr[e];
+        arr[e]=temp;
+        return pow(arr,s+1,e-1);
+    }
+	public static void main(String[] args) {
+	    Scanner cs=new Scanner(System.in);
+	    int n=cs.nextInt();
+	    int i;
+	    int arr[]=new int[n];
+	    for(i=0;i<n;i++){
+	        arr[i]=cs.nextInt();
+	    }
+	    pow(arr,0,n-1);
+	    for(int j:arr)
+	    System.out.println(arr[j]+" ");
+	 
+    
