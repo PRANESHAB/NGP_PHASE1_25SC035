@@ -359,3 +359,56 @@ public static void main(String []args){
     m.display();
 }
 }
+8.reverse 
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail,prev;
+    void insert(int d){
+        Node n= new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+   void display(){
+        if(head==null){
+            System.out.println("Linked List Empty");
+            return;
+    }
+    else{
+        Node tail=head;
+        while(tail.next!=null){
+            tail=tail.next;
+        }
+        while(tail!=head.prev){
+            System.out.print(tail.data+" ");
+            tail=tail.prev;
+        }
+    }
+}
+public static void main(String []args){
+    Scanner cs=new Scanner(System.in);
+    int d=cs.nextInt();
+    Main m=new Main();
+    while(d!=-1){
+        m.insert(d);
+        d=cs.nextInt();
+    }
+    m.display();
+}
+}
