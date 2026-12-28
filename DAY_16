@@ -29,7 +29,7 @@ class Main{
     else{
         Node tail=head;
         while(tail!=null){
-           System.out.print(tail.data+"->"); 
+           System.out.print(tail.data+" "); 
            tail=tail.next;
         }
     }
