@@ -513,3 +513,59 @@ public static void main(String []args){
     m.display();
 }
 }
+11.
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail,prev;
+    void insert(int d){
+        Node n= new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+   void display(){
+       Scanner cs=new Scanner(System.in);
+       int g=cs.nextInt();
+       int c=0;
+        if(head==null){
+            System.out.println("Linked List Empty");
+            return;
+    }
+    else{
+        Node tail=head;
+        while(tail!=null){
+            if(tail.data==g){
+            c++;
+        }
+        tail=tail.next;
+        }
+    }    System.out.println(c);
+}
+public static void main(String []args){
+    Scanner cs=new Scanner(System.in);
+    int n=cs.nextInt();
+    Main m=new Main();
+    for(int i=0;i<n;i++){
+        int d=cs.nextInt();
+        m.insert(d);
+        
+    }
+    m.display();
+}
+}
