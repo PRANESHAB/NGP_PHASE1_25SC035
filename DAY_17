@@ -52,3 +52,197 @@ class Main{
 		m.display();
 	}
 }
+2.
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n= new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void insertAtBeginning(int i){
+        Node n=new Node(i);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+                n.next=head;
+                head=n;
+                return;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.println("Linked List Empty");
+            return;
+    }
+    else{
+        Node tail=head;
+        while(tail!=null){
+           System.out.print(tail.data+" "); 
+           tail=tail.next;
+        }
+    }
+}
+public static void main(String []args){
+    Scanner cs=new Scanner(System.in);
+    int d=cs.nextInt();
+    Main m=new Main();
+    while(d!=-1){
+        m.insert(d);
+        d=cs.nextInt();
+    }
+    int i=cs.nextInt();
+    m.insertAtBeginning(i);
+    m.display();
+}
+}
+3.
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n= new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void insertAtEnd(int i){
+        Node n=new Node(i);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+                tail.next=n;
+                n=tail;
+                return;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.println("Linked List Empty");
+            return;
+    }
+    else{
+        Node tail=head;
+        while(tail!=null){
+           System.out.print(tail.data+" "); 
+           tail=tail.next;
+        }
+    }
+}
+public static void main(String []args){
+    Scanner cs=new Scanner(System.in);
+    int d=cs.nextInt();
+    Main m=new Main();
+    while(d!=-1){
+        m.insert(d);
+        d=cs.nextInt();
+    }
+    int i=cs.nextInt();
+    m.insertAtEnd(i);
+    m.display();
+}
+}
+3.
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n= new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void insertAtPosition(int k,int i){
+        Node n=new Node(i);
+        if(k==1){
+            n.next=head;
+            head=n;
+            tail=n;
+            return;
+        }
+        Node tail=head;
+        for(i=1;i<k-1;i++){
+            tail=tail.next;
+        }
+        if(tail==null){
+            System.out.println("Invalid position");
+            return;
+        }
+        n.next=tail.next;
+        tail.next=n;
+        if(n.next==null)
+        tail=n;
+        
+    }
+    void display(){
+        if(head==null){
+            System.out.println("Linked List Empty");
+            return;
+    }
+    else{
+        Node tail=head;
+        while(tail!=null){
+           System.out.print(tail.data+" "); 
+           tail=tail.next;
+        }
+    }
+}
+public static void main(String []args){
+    Scanner cs=new Scanner(System.in);
+    int d=cs.nextInt();
+    Main m=new Main();
+    while(d!=-1){
+        m.insert(d);
+        d=cs.nextInt();
+    }
+    int i=cs.nextInt();
+    int k=cs.nextInt();
+    m.insertAtPosition(i,k);
+    m.display();
+}
+}
